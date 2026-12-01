@@ -12,7 +12,7 @@ const isoDay=d=>d.toISOString().slice(0,10);const addDays=(s,n)=>{const d=new Da
 async function J(url){for(let i=0;i<4;i++){try{const r=await fetch(url,{headers:{'User-Agent':'pronostico-dolores/1.0'}});const j=await r.json();if(j.error)throw new Error(j.reason);return j}catch(e){if(i===3)throw e;await new Promise(s=>setTimeout(s,6000))}}}
 
 const today=isoDay(new Date(Date.now()-3*3600e3));
-const END=addDays(today,-6), START=addDays(END,-185);
+const END=addDays(today,-6), START=addDays(END,-250);
 const out={generado:new Date().toISOString(),ventana:{desde:START,hasta:END},grilla:{},obs:{},metodos:{},modelos:{},temp:{}};
 
 // 1) Punto de grilla que usa cada modelo para Dolores
@@ -45,7 +45,7 @@ for(const [id,m] of Object.entries(MODELS)){
 }
 
 // 4) Métodos de combinación, evaluados día por día con entrenamiento solo en el pasado disponible
-const TRAIN=60, LAG=6; // ERA5 llega con ~6 días de demora
+const TRAIN=60, LAG=6, TRAIN_L=120; // ERA5 llega con ~6 días de demora
 function stats(id,l,from,to){ // MAE, sesgo y puntaje de lluvia del modelo en [from,to]
   let n=0,ae=0,so=0,sf=0,hit=0,pod=0,podN=0,mm=0;
   for(const d of days){if(d<from||d>to)continue;const f=F[id][l]&&F[id][l][d];if(!f||!isNum(f.p))continue;const o=O[d].p;
@@ -53,17 +53,19 @@ function stats(id,l,from,to){ // MAE, sesgo y puntaje de lluvia del modelo en [f
   if(n<20)return null;
   const score=podN?(100*hit/n+100*mm/n+100*pod/podN)/3:(100*hit/n+100*mm/n)/2;
   return {n,mae:ae/n,bias:sf>0?Math.min(2,Math.max(0.5,so/sf)):1,score}}
-const METHODS=['promedio_simple','mediana','actual_puntaje3','inv_error2','sesgo_corregido_promedio','sesgo_corregido_inv_error2','mejor_modelo','promedio_recortado'];
+const METHODS=['promedio_simple','mediana','actual_puntaje3','inv_error2','sesgo_corregido_promedio','sesgo_corregido_inv_error2','mejor_modelo','promedio_recortado','puntaje6','puntaje3_recortado','top3','aifs_solo','puntaje3_120d','puntaje3_120d_recortado','inv_error4_120d','sesgo_parcial_puntaje3_120d'];
 const res={};for(const l of LEADS){res[l]={};for(const k of METHODS)res[l][k]=[]}
 const perModel={};for(const id in MODELS){perModel[id]={};for(const l of LEADS)perModel[id][l]=[]}
-const testDays=days.filter(d=>d>=addDays(START,TRAIN+LAG+7));
+const testDays=days.filter(d=>d>=addDays(START,TRAIN_L+LAG+8));
 for(const l of LEADS){
   for(const d of testDays){
     const o=O[d].p;const to=addDays(d,-(l+LAG)),from=addDays(to,-TRAIN);
     const ent=[];
-    for(const id in MODELS){const f=F[id][l]&&F[id][l][d];if(!f||!isNum(f.p))continue;const s=stats(id,l,from,to);ent.push({id,v:f.p,s});perModel[id][l].push([f.p,o])}
+    const fromL=addDays(to,-TRAIN_L);
+    for(const id in MODELS){const f=F[id][l]&&F[id][l][d];if(!f||!isNum(f.p))continue;const s=stats(id,l,from,to),sL=stats(id,l,fromL,to);ent.push({id,v:f.p,s,sL});perModel[id][l].push([f.p,o])}
     if(ent.length<3)continue;
-    const ok=ent.filter(e=>e.s);
+    const ok=ent.filter(e=>e.s),okL=ent.filter(e=>e.sL);
+    const trimW=(arr,wf,vf)=>{if(arr.length<5)return arr.length?wv(arr,wf,vf):mean(v);const s2=[...arr].sort((a,b)=>vf(a)-vf(b)).slice(1,-1);return wv(s2,wf,vf)};
     const wv=(arr,wf,vf=e=>e.v)=>{let a=0,w=0;arr.forEach(e=>{const k=wf(e);a+=k*vf(e);w+=k});return w?a/w:null};
     const v=ent.map(e=>e.v);const srt=[...v].sort((a,b)=>a-b);
     const P={
@@ -74,7 +76,15 @@ for(const l of LEADS){
       sesgo_corregido_promedio:ok.length?mean(ok.map(e=>e.v*e.s.bias)):mean(v),
       sesgo_corregido_inv_error2:ok.length?wv(ok,e=>1/Math.pow(e.s.mae+0.3,2),e=>e.v*e.s.bias):mean(v),
       mejor_modelo:ok.length?ok.reduce((b,e)=>e.s.mae<b.s.mae?e:b).v:mean(v),
-      promedio_recortado:srt.length>=5?mean(srt.slice(1,-1)):mean(v)};
+      promedio_recortado:srt.length>=5?mean(srt.slice(1,-1)):mean(v),
+      puntaje6:ok.length?wv(ok,e=>Math.pow(e.s.score/100,6)):mean(v),
+      puntaje3_recortado:trimW(ok,e=>Math.pow(e.s.score/100,3),e=>e.v),
+      top3:ok.length>=3?mean([...ok].sort((a,b)=>a.s.mae-b.s.mae).slice(0,3).map(e=>e.v)):mean(v),
+      aifs_solo:(ent.find(e=>e.id==='aifs')||{v:mean(v)}).v,
+      puntaje3_120d:okL.length?wv(okL,e=>Math.pow(e.sL.score/100,3)):mean(v),
+      puntaje3_120d_recortado:trimW(okL,e=>Math.pow(e.sL.score/100,3),e=>e.v),
+      inv_error4_120d:okL.length?wv(okL,e=>1/Math.pow(e.sL.mae+0.3,4)):mean(v),
+      sesgo_parcial_puntaje3_120d:okL.length?wv(okL,e=>Math.pow(e.sL.score/100,3),e=>e.v*Math.sqrt(e.sL.bias)):mean(v)};
     for(const k of METHODS)res[l][k].push([P[k],o]);
   }
 }
