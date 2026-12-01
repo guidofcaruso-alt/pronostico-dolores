@@ -53,7 +53,7 @@ function stats(id,l,from,to){ // MAE, sesgo y puntaje de lluvia del modelo en [f
   if(n<20)return null;
   const score=podN?(100*hit/n+100*mm/n+100*pod/podN)/3:(100*hit/n+100*mm/n)/2;
   return {n,mae:ae/n,bias:sf>0?Math.min(2,Math.max(0.5,so/sf)):1,score}}
-const METHODS=['promedio_simple','mediana','actual_puntaje3','inv_error2','sesgo_corregido_promedio','sesgo_corregido_inv_error2','mejor_modelo','promedio_recortado','puntaje6','puntaje3_recortado','top3','aifs_solo','puntaje3_120d','puntaje3_120d_recortado','inv_error4_120d','sesgo_parcial_puntaje3_120d'];
+const METHODS=['promedio_simple','mediana','actual_puntaje3','inv_error2','sesgo_corregido_promedio','sesgo_corregido_inv_error2','mejor_modelo','promedio_recortado','puntaje6','puntaje3_recortado','top3','aifs_solo','puntaje3_120d','puntaje3_120d_recortado','inv_error4_120d','sesgo_parcial_puntaje3_120d','mezcla_aifs33','mezcla_aifs50','mezcla_aifs50_recortado','mezcla_aifs33_recortado'];
 const res={};for(const l of LEADS){res[l]={};for(const k of METHODS)res[l][k]=[]}
 const perModel={};for(const id in MODELS){perModel[id]={};for(const l of LEADS)perModel[id][l]=[]}
 const testDays=days.filter(d=>d>=addDays(START,TRAIN_L+LAG+8));
@@ -84,7 +84,11 @@ for(const l of LEADS){
       puntaje3_120d:okL.length?wv(okL,e=>Math.pow(e.sL.score/100,3)):mean(v),
       puntaje3_120d_recortado:trimW(okL,e=>Math.pow(e.sL.score/100,3),e=>e.v),
       inv_error4_120d:okL.length?wv(okL,e=>1/Math.pow(e.sL.mae+0.3,4)):mean(v),
+      mezcla_aifs33:null,mezcla_aifs50:null,mezcla_aifs50_recortado:null,mezcla_aifs33_recortado:null,
       sesgo_parcial_puntaje3_120d:okL.length?wv(okL,e=>Math.pow(e.sL.score/100,3),e=>e.v*Math.sqrt(e.sL.bias)):mean(v)};
+    {const a=ent.find(e=>e.id==='aifs');const base=P.actual_puntaje3,tr=P.puntaje3_recortado;
+     P.mezcla_aifs33=a?0.33*a.v+0.67*base:base;P.mezcla_aifs50=a?0.5*a.v+0.5*base:base;
+     P.mezcla_aifs50_recortado=a?0.5*a.v+0.5*tr:tr;P.mezcla_aifs33_recortado=a?0.33*a.v+0.67*tr:tr;}
     for(const k of METHODS)res[l][k].push([P[k],o]);
   }
 }
