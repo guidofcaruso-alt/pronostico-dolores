@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-01T21:20:45.790Z",
+ "generado": "2026-12-01T21:23:19.704Z",
  "ventana": {
-  "desde": "2026-05-24",
+  "desde": "2026-03-20",
   "hasta": "2026-11-25"
  },
  "grilla": {
@@ -68,10 +68,10 @@
  },
  "obs": {
   "era5": {
-   "dias": 185,
-   "total_mm": 448,
-   "dias_lluvia_1mm": 52,
-   "dias_5mm": 22,
+   "dias": 250,
+   "total_mm": 696,
+   "dias_lluvia_1mm": 69,
+   "dias_5mm": 31,
    "lat": -33.5,
    "lon": -58.25,
    "elev": 21
@@ -86,10 +86,10 @@
    "elev": 21
   },
   "best_match": {
-   "dias": 186,
-   "total_mm": 443,
-   "dias_lluvia_1mm": 47,
-   "dias_5mm": 22,
+   "dias": 251,
+   "total_mm": 676,
+   "dias_lluvia_1mm": 66,
+   "dias_5mm": 32,
    "lat": -33.56766,
    "lon": -58.215607,
    "elev": 21
@@ -98,942 +98,1502 @@
  "metodos": {
   "1": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 1.35,
-    "rmse": 3.86,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 2.7,
-    "cuando_dice_5mm_llueve": 92.3,
-    "total_pronosticado_vs_real": 0.8
-   },
-   "mediana": {
-    "dias": 112,
-    "error_medio_mm": 1.46,
-    "rmse": 4.03,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 2.7,
-    "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.67
-   },
-   "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 1.35,
-    "rmse": 3.86,
-    "acierta_si_llueve_o_no": 84.8,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 2.7,
-    "cuando_dice_5mm_llueve": 92.3,
-    "total_pronosticado_vs_real": 0.81
-   },
-   "inv_error2": {
-    "dias": 112,
+    "dias": 116,
     "error_medio_mm": 1.39,
-    "rmse": 3.94,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 92.3,
-    "total_pronosticado_vs_real": 0.79
-   },
-   "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 1.47,
-    "rmse": 4.09,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
+    "rmse": 3.88,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 92.9,
-    "total_pronosticado_vs_real": 0.95
+    "total_pronosticado_vs_real": 0.84
+   },
+   "mediana": {
+    "dias": 116,
+    "error_medio_mm": 1.42,
+    "rmse": 3.96,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.7
+   },
+   "actual_puntaje3": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.87,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.85
+   },
+   "inv_error2": {
+    "dias": 116,
+    "error_medio_mm": 1.41,
+    "rmse": 3.94,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.83
+   },
+   "sesgo_corregido_promedio": {
+    "dias": 116,
+    "error_medio_mm": 1.55,
+    "rmse": 4.26,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 1
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.48,
-    "rmse": 4.12,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 86.7,
-    "total_pronosticado_vs_real": 0.95
+    "dias": 116,
+    "error_medio_mm": 1.57,
+    "rmse": 4.35,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 87.5,
+    "total_pronosticado_vs_real": 1.01
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 1.81,
-    "rmse": 5.05,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 81.8,
-    "total_pronosticado_vs_real": 0.56
+    "dias": 116,
+    "error_medio_mm": 1.83,
+    "rmse": 5.03,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 83.3,
+    "total_pronosticado_vs_real": 0.58
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 1.35,
+    "dias": 116,
+    "error_medio_mm": 1.38,
     "rmse": 3.94,
-    "acierta_si_llueve_o_no": 82.1,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 1.4,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 1.3,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.72
+    "total_pronosticado_vs_real": 0.78
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 1.4,
+    "rmse": 3.87,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.86
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.97,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.79
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 1.57,
+    "rmse": 4.37,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.85
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 1.71,
+    "rmse": 4.31,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 88.9,
+    "total_pronosticado_vs_real": 1.01
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.9,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.85
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.97,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.78
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.4,
+    "rmse": 3.85,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.84
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.4,
+    "rmse": 3.92,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.87
    }
   },
   "2": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 1.41,
-    "rmse": 3.9,
-    "acierta_si_llueve_o_no": 85.7,
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.83,
+    "acierta_si_llueve_o_no": 86.2,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 4.1,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.77
+    "total_pronosticado_vs_real": 0.81
    },
    "mediana": {
-    "dias": 112,
-    "error_medio_mm": 1.51,
-    "rmse": 4.05,
-    "acierta_si_llueve_o_no": 81.3,
-    "detecta_lluvias_5mm": 92.9,
+    "dias": 116,
+    "error_medio_mm": 1.52,
+    "rmse": 4.01,
+    "acierta_si_llueve_o_no": 81.9,
+    "detecta_lluvias_5mm": 87.5,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.62
+    "total_pronosticado_vs_real": 0.67
    },
    "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 1.41,
-    "rmse": 3.89,
-    "acierta_si_llueve_o_no": 84.8,
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.83,
+    "acierta_si_llueve_o_no": 85.3,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 4.1,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.78
+    "total_pronosticado_vs_real": 0.81
    },
    "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.42,
-    "rmse": 3.91,
-    "acierta_si_llueve_o_no": 86.6,
+    "dias": 116,
+    "error_medio_mm": 1.4,
+    "rmse": 3.85,
+    "acierta_si_llueve_o_no": 87.1,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 4.1,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.79
+    "total_pronosticado_vs_real": 0.82
    },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 1.46,
-    "rmse": 3.96,
-    "acierta_si_llueve_o_no": 83.9,
+    "dias": 116,
+    "error_medio_mm": 1.5,
+    "rmse": 3.99,
+    "acierta_si_llueve_o_no": 84.5,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 5.5,
+    "falsas_alarmas": 5.3,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.88
+    "total_pronosticado_vs_real": 0.92
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.47,
-    "rmse": 3.96,
-    "acierta_si_llueve_o_no": 85.7,
+    "dias": 116,
+    "error_medio_mm": 1.5,
+    "rmse": 3.99,
+    "acierta_si_llueve_o_no": 86.2,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 5.5,
+    "falsas_alarmas": 5.3,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.91
+    "total_pronosticado_vs_real": 0.95
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 2.02,
-    "rmse": 5.16,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 78.6,
-    "total_pronosticado_vs_real": 0.9
+    "dias": 116,
+    "error_medio_mm": 2.05,
+    "rmse": 5.15,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 80,
+    "total_pronosticado_vs_real": 0.93
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 1.44,
-    "rmse": 3.95,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
+    "dias": 116,
+    "error_medio_mm": 1.42,
+    "rmse": 3.89,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.68
+    "total_pronosticado_vs_real": 0.72
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.83,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 100,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.81
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.42,
+    "rmse": 3.9,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.72
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 1.59,
+    "rmse": 4.16,
+    "acierta_si_llueve_o_no": 87.1,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 77.8,
+    "total_pronosticado_vs_real": 0.94
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 1.49,
+    "rmse": 3.62,
+    "acierta_si_llueve_o_no": 81.9,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 82.4,
+    "total_pronosticado_vs_real": 0.91
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.38,
+    "rmse": 3.84,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 100,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 0.81
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.42,
+    "rmse": 3.88,
+    "acierta_si_llueve_o_no": 86.2,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.73
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.47,
+    "rmse": 4.01,
+    "acierta_si_llueve_o_no": 86.2,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 0.83
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.4,
+    "rmse": 3.86,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 100,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.8
    }
   },
   "3": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 1.68,
-    "rmse": 4.32,
-    "acierta_si_llueve_o_no": 83,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.73
-   },
-   "mediana": {
-    "dias": 112,
-    "error_medio_mm": 1.7,
-    "rmse": 4.88,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.55
-   },
-   "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 1.64,
-    "rmse": 4.22,
-    "acierta_si_llueve_o_no": 83,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.73
-   },
-   "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.68,
+    "dias": 116,
+    "error_medio_mm": 1.71,
     "rmse": 4.31,
-    "acierta_si_llueve_o_no": 84.8,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 6.8,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 6.7,
     "cuando_dice_5mm_llueve": 100,
     "total_pronosticado_vs_real": 0.74
    },
+   "mediana": {
+    "dias": 116,
+    "error_medio_mm": 1.71,
+    "rmse": 4.82,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.58
+   },
+   "actual_puntaje3": {
+    "dias": 116,
+    "error_medio_mm": 1.67,
+    "rmse": 4.2,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.74
+   },
+   "inv_error2": {
+    "dias": 116,
+    "error_medio_mm": 1.69,
+    "rmse": 4.27,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.75
+   },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 1.73,
-    "rmse": 4.23,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 83.3,
-    "total_pronosticado_vs_real": 0.95
+    "dias": 116,
+    "error_medio_mm": 1.76,
+    "rmse": 4.21,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 84.2,
+    "total_pronosticado_vs_real": 0.97
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.68,
-    "rmse": 4.18,
-    "acierta_si_llueve_o_no": 84.8,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 93.8,
-    "total_pronosticado_vs_real": 0.94
+    "dias": 116,
+    "error_medio_mm": 1.72,
+    "rmse": 4.2,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 94.1,
+    "total_pronosticado_vs_real": 0.97
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 2.09,
-    "rmse": 5.38,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 91.7,
-    "total_pronosticado_vs_real": 0.77
+    "dias": 116,
+    "error_medio_mm": 2.17,
+    "rmse": 5.49,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 92.3,
+    "total_pronosticado_vs_real": 0.84
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 1.65,
-    "rmse": 4.61,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 4.1,
+    "dias": 116,
+    "error_medio_mm": 1.69,
+    "rmse": 4.59,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.62
+    "total_pronosticado_vs_real": 0.64
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 1.64,
+    "rmse": 4.13,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.74
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.68,
+    "rmse": 4.51,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.64
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 1.95,
+    "rmse": 4.76,
+    "acierta_si_llueve_o_no": 86.2,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 89.5,
+    "total_pronosticado_vs_real": 0.84
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 1.63,
+    "rmse": 3.91,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 100,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 83.3,
+    "total_pronosticado_vs_real": 0.89
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.69,
+    "rmse": 4.25,
+    "acierta_si_llueve_o_no": 83.6,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.74
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.67,
+    "rmse": 4.51,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.64
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.72,
+    "rmse": 4.4,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.73
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 1.68,
+    "rmse": 4.17,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.79
    }
   },
   "4": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 1.88,
-    "rmse": 4.66,
-    "acierta_si_llueve_o_no": 86.6,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 86.7,
-    "total_pronosticado_vs_real": 0.84
+    "dias": 116,
+    "error_medio_mm": 2.05,
+    "rmse": 5.09,
+    "acierta_si_llueve_o_no": 87.1,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 87.5,
+    "total_pronosticado_vs_real": 0.78
    },
    "mediana": {
-    "dias": 112,
-    "error_medio_mm": 1.83,
-    "rmse": 4.89,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 64.3,
+    "dias": 116,
+    "error_medio_mm": 2.05,
+    "rmse": 5.46,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 62.5,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.55
+    "total_pronosticado_vs_real": 0.51
    },
    "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 1.83,
-    "rmse": 4.59,
-    "acierta_si_llueve_o_no": 85.7,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 85.7,
-    "total_pronosticado_vs_real": 0.83
+    "dias": 116,
+    "error_medio_mm": 2,
+    "rmse": 5.01,
+    "acierta_si_llueve_o_no": 86.2,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 86.7,
+    "total_pronosticado_vs_real": 0.77
    },
    "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 1.79,
-    "rmse": 4.5,
-    "acierta_si_llueve_o_no": 84.8,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 92.9,
-    "total_pronosticado_vs_real": 0.84
+    "dias": 116,
+    "error_medio_mm": 1.97,
+    "rmse": 4.96,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 0.78
    },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 2.24,
-    "rmse": 5.52,
-    "acierta_si_llueve_o_no": 86.6,
-    "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 83.3,
-    "total_pronosticado_vs_real": 1.01
+    "dias": 116,
+    "error_medio_mm": 2.39,
+    "rmse": 5.83,
+    "acierta_si_llueve_o_no": 87.1,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 84.2,
+    "total_pronosticado_vs_real": 0.93
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 2.17,
-    "rmse": 5.37,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 84.2,
-    "total_pronosticado_vs_real": 1.05
+    "dias": 116,
+    "error_medio_mm": 2.3,
+    "rmse": 5.63,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 85,
+    "total_pronosticado_vs_real": 0.97
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 1.97,
-    "rmse": 4.73,
-    "acierta_si_llueve_o_no": 75.9,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 91.7,
-    "total_pronosticado_vs_real": 0.9
+    "dias": 116,
+    "error_medio_mm": 2.1,
+    "rmse": 5.01,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.86
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 1.83,
-    "rmse": 4.75,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 78.6,
+    "dias": 116,
+    "error_medio_mm": 2.01,
+    "rmse": 5.21,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 75,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.67
+    "total_pronosticado_vs_real": 0.63
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 1.94,
+    "rmse": 4.93,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 92.9,
+    "total_pronosticado_vs_real": 0.76
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.97,
+    "rmse": 5.15,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.63
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 2.08,
+    "rmse": 5.01,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.8
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 1.9,
+    "rmse": 4.45,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 81,
+    "total_pronosticado_vs_real": 0.91
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.02,
+    "rmse": 5.03,
+    "acierta_si_llueve_o_no": 85.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 86.7,
+    "total_pronosticado_vs_real": 0.78
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 1.99,
+    "rmse": 5.2,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 2.7,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.64
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.08,
+    "rmse": 5.47,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 100,
+    "total_pronosticado_vs_real": 0.74
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.06,
+    "rmse": 5.25,
+    "acierta_si_llueve_o_no": 88.8,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 87.5,
+    "total_pronosticado_vs_real": 0.79
    }
   },
   "5": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 2.46,
-    "rmse": 6.1,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 70.6,
-    "total_pronosticado_vs_real": 0.83
+    "dias": 116,
+    "error_medio_mm": 2.66,
+    "rmse": 6.58,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 72.2,
+    "total_pronosticado_vs_real": 0.76
    },
    "mediana": {
-    "dias": 112,
-    "error_medio_mm": 2.33,
-    "rmse": 6.35,
+    "dias": 116,
+    "error_medio_mm": 2.57,
+    "rmse": 6.95,
     "acierta_si_llueve_o_no": 75.9,
-    "detecta_lluvias_5mm": 64.3,
-    "falsas_alarmas": 6.8,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 6.7,
     "cuando_dice_5mm_llueve": 90.9,
-    "total_pronosticado_vs_real": 0.56
+    "total_pronosticado_vs_real": 0.5
    },
    "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 2.42,
-    "rmse": 6,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 11,
-    "cuando_dice_5mm_llueve": 68.4,
-    "total_pronosticado_vs_real": 0.83
+    "dias": 116,
+    "error_medio_mm": 2.62,
+    "rmse": 6.5,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 70,
+    "total_pronosticado_vs_real": 0.76
    },
    "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 2.45,
-    "rmse": 6,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 68.4,
-    "total_pronosticado_vs_real": 0.86
+    "dias": 116,
+    "error_medio_mm": 2.65,
+    "rmse": 6.47,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 70,
+    "total_pronosticado_vs_real": 0.78
    },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 3.06,
-    "rmse": 6.99,
-    "acierta_si_llueve_o_no": 75.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 65.2,
-    "total_pronosticado_vs_real": 1.13
+    "dias": 116,
+    "error_medio_mm": 3.2,
+    "rmse": 7.25,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 66.7,
+    "total_pronosticado_vs_real": 1.03
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 3.05,
-    "rmse": 6.87,
-    "acierta_si_llueve_o_no": 75.9,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 15.1,
-    "cuando_dice_5mm_llueve": 61.5,
-    "total_pronosticado_vs_real": 1.17
+    "dias": 116,
+    "error_medio_mm": 3.18,
+    "rmse": 7.1,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 14.7,
+    "cuando_dice_5mm_llueve": 63,
+    "total_pronosticado_vs_real": 1.07
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 2.57,
-    "rmse": 6.26,
-    "acierta_si_llueve_o_no": 74.1,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 13.7,
-    "cuando_dice_5mm_llueve": 68.8,
-    "total_pronosticado_vs_real": 1.06
+    "dias": 116,
+    "error_medio_mm": 2.8,
+    "rmse": 6.75,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 14.7,
+    "cuando_dice_5mm_llueve": 70.6,
+    "total_pronosticado_vs_real": 0.96
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 2.31,
-    "rmse": 6.17,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 8.2,
+    "dias": 116,
+    "error_medio_mm": 2.54,
+    "rmse": 6.73,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 86.7,
+    "total_pronosticado_vs_real": 0.58
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 2.61,
+    "rmse": 6.44,
+    "acierta_si_llueve_o_no": 81.9,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 66.7,
+    "total_pronosticado_vs_real": 0.77
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.52,
+    "rmse": 6.79,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 8,
     "cuando_dice_5mm_llueve": 85.7,
-    "total_pronosticado_vs_real": 0.64
+    "total_pronosticado_vs_real": 0.57
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 2.6,
+    "rmse": 6.07,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 65,
+    "total_pronosticado_vs_real": 0.83
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 2.24,
+    "rmse": 5.98,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 87.5,
+    "total_pronosticado_vs_real": 0.83
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.65,
+    "rmse": 6.56,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 70,
+    "total_pronosticado_vs_real": 0.76
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.54,
+    "rmse": 6.78,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 85.7,
+    "total_pronosticado_vs_real": 0.57
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.7,
+    "rmse": 6.55,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 65,
+    "total_pronosticado_vs_real": 0.82
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.81,
+    "rmse": 6.76,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 63.6,
+    "total_pronosticado_vs_real": 0.83
    }
   },
   "6": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 2.52,
-    "rmse": 6.15,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 66.7,
-    "total_pronosticado_vs_real": 0.71
+    "dias": 116,
+    "error_medio_mm": 2.72,
+    "rmse": 6.52,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 68.8,
+    "total_pronosticado_vs_real": 0.67
    },
    "mediana": {
-    "dias": 112,
-    "error_medio_mm": 2.33,
-    "rmse": 6.38,
+    "dias": 116,
+    "error_medio_mm": 2.61,
+    "rmse": 7.06,
     "acierta_si_llueve_o_no": 75,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 4.1,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 5.3,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.36
+    "total_pronosticado_vs_real": 0.33
    },
    "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 2.51,
-    "rmse": 6.18,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 61.5,
-    "total_pronosticado_vs_real": 0.68
+    "dias": 116,
+    "error_medio_mm": 2.68,
+    "rmse": 6.45,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 60,
+    "total_pronosticado_vs_real": 0.66
    },
    "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 2.43,
-    "rmse": 5.98,
-    "acierta_si_llueve_o_no": 81.3,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 68.8,
+    "dias": 116,
+    "error_medio_mm": 2.51,
+    "rmse": 6.02,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 70.6,
     "total_pronosticado_vs_real": 0.71
    },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 2.9,
-    "rmse": 6.32,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 13.7,
-    "cuando_dice_5mm_llueve": 62.5,
-    "total_pronosticado_vs_real": 1.04
+    "dias": 116,
+    "error_medio_mm": 3.08,
+    "rmse": 6.65,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 14.7,
+    "cuando_dice_5mm_llueve": 64,
+    "total_pronosticado_vs_real": 0.96
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 2.86,
-    "rmse": 6.17,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 13.7,
-    "cuando_dice_5mm_llueve": 62.5,
-    "total_pronosticado_vs_real": 1.06
+    "dias": 116,
+    "error_medio_mm": 2.9,
+    "rmse": 6.15,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 14.7,
+    "cuando_dice_5mm_llueve": 64,
+    "total_pronosticado_vs_real": 1.03
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 2.66,
-    "rmse": 6.15,
-    "acierta_si_llueve_o_no": 68.8,
-    "detecta_lluvias_5mm": 42.9,
-    "falsas_alarmas": 9.6,
-    "cuando_dice_5mm_llueve": 63.6,
-    "total_pronosticado_vs_real": 0.58
+    "dias": 116,
+    "error_medio_mm": 2.76,
+    "rmse": 6.36,
+    "acierta_si_llueve_o_no": 69.8,
+    "detecta_lluvias_5mm": 50,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 66.7,
+    "total_pronosticado_vs_real": 0.69
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 2.28,
-    "rmse": 6.14,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 6.8,
+    "dias": 116,
+    "error_medio_mm": 2.53,
+    "rmse": 6.74,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 8,
     "cuando_dice_5mm_llueve": 85.7,
-    "total_pronosticado_vs_real": 0.48
+    "total_pronosticado_vs_real": 0.45
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 2.65,
+    "rmse": 6.4,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 57.1,
+    "total_pronosticado_vs_real": 0.65
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.53,
+    "rmse": 6.73,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 77.8,
+    "total_pronosticado_vs_real": 0.45
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 2.61,
+    "rmse": 6.15,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 72.7,
+    "total_pronosticado_vs_real": 0.74
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 2.7,
+    "rmse": 6.46,
+    "acierta_si_llueve_o_no": 72.4,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 60,
+    "total_pronosticado_vs_real": 0.67
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.71,
+    "rmse": 6.5,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 66.7,
+    "total_pronosticado_vs_real": 0.68
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.54,
+    "rmse": 6.75,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 77.8,
+    "total_pronosticado_vs_real": 0.45
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.6,
+    "rmse": 6.36,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 70.6,
+    "total_pronosticado_vs_real": 0.67
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 2.78,
+    "rmse": 6.5,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 70,
+    "total_pronosticado_vs_real": 0.75
    }
   },
   "7": {
    "promedio_simple": {
-    "dias": 112,
-    "error_medio_mm": 2.77,
-    "rmse": 6.11,
-    "acierta_si_llueve_o_no": 69.6,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 15.1,
-    "cuando_dice_5mm_llueve": 44.4,
-    "total_pronosticado_vs_real": 0.76
+    "dias": 116,
+    "error_medio_mm": 3.01,
+    "rmse": 6.6,
+    "acierta_si_llueve_o_no": 69.8,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 45,
+    "total_pronosticado_vs_real": 0.73
    },
    "mediana": {
-    "dias": 112,
-    "error_medio_mm": 2.53,
-    "rmse": 6.59,
-    "acierta_si_llueve_o_no": 75,
-    "detecta_lluvias_5mm": 42.9,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 57.1,
-    "total_pronosticado_vs_real": 0.41
+    "dias": 116,
+    "error_medio_mm": 2.83,
+    "rmse": 7.22,
+    "acierta_si_llueve_o_no": 74.1,
+    "detecta_lluvias_5mm": 43.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 50,
+    "total_pronosticado_vs_real": 0.4
    },
    "actual_puntaje3": {
-    "dias": 112,
-    "error_medio_mm": 2.8,
-    "rmse": 6.11,
-    "acierta_si_llueve_o_no": 72.3,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 16.4,
-    "cuando_dice_5mm_llueve": 53.3,
-    "total_pronosticado_vs_real": 0.78
+    "dias": 116,
+    "error_medio_mm": 3.03,
+    "rmse": 6.55,
+    "acierta_si_llueve_o_no": 72.4,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 17.3,
+    "cuando_dice_5mm_llueve": 52.9,
+    "total_pronosticado_vs_real": 0.75
    },
    "inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 2.79,
-    "rmse": 6.31,
-    "acierta_si_llueve_o_no": 73.2,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 16.4,
-    "cuando_dice_5mm_llueve": 47.1,
-    "total_pronosticado_vs_real": 0.76
+    "dias": 116,
+    "error_medio_mm": 3.08,
+    "rmse": 6.94,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 17.3,
+    "cuando_dice_5mm_llueve": 44.4,
+    "total_pronosticado_vs_real": 0.7
    },
    "sesgo_corregido_promedio": {
-    "dias": 112,
-    "error_medio_mm": 2.99,
-    "rmse": 6.35,
-    "acierta_si_llueve_o_no": 69.6,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 16.4,
-    "cuando_dice_5mm_llueve": 47.8,
-    "total_pronosticado_vs_real": 0.94
+    "dias": 116,
+    "error_medio_mm": 3.25,
+    "rmse": 6.93,
+    "acierta_si_llueve_o_no": 69.8,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 17.3,
+    "cuando_dice_5mm_llueve": 48,
+    "total_pronosticado_vs_real": 0.86
    },
    "sesgo_corregido_inv_error2": {
-    "dias": 112,
-    "error_medio_mm": 3.18,
-    "rmse": 6.51,
-    "acierta_si_llueve_o_no": 67.9,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 19.2,
-    "cuando_dice_5mm_llueve": 48,
-    "total_pronosticado_vs_real": 1.02
+    "dias": 116,
+    "error_medio_mm": 3.46,
+    "rmse": 7.13,
+    "acierta_si_llueve_o_no": 67.2,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 20,
+    "cuando_dice_5mm_llueve": 46.2,
+    "total_pronosticado_vs_real": 0.94
    },
    "mejor_modelo": {
-    "dias": 112,
-    "error_medio_mm": 3.17,
-    "rmse": 7.41,
-    "acierta_si_llueve_o_no": 74.1,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 53.3,
-    "total_pronosticado_vs_real": 0.74
+    "dias": 116,
+    "error_medio_mm": 3.44,
+    "rmse": 7.91,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 56.3,
+    "falsas_alarmas": 13.3,
+    "cuando_dice_5mm_llueve": 50,
+    "total_pronosticado_vs_real": 0.68
    },
    "promedio_recortado": {
-    "dias": 112,
-    "error_medio_mm": 2.53,
-    "rmse": 6.43,
-    "acierta_si_llueve_o_no": 76.8,
+    "dias": 116,
+    "error_medio_mm": 2.82,
+    "rmse": 7.03,
+    "acierta_si_llueve_o_no": 76.7,
     "detecta_lluvias_5mm": 50,
-    "falsas_alarmas": 9.6,
-    "cuando_dice_5mm_llueve": 50,
-    "total_pronosticado_vs_real": 0.52
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 44.4,
+    "total_pronosticado_vs_real": 0.5
+   },
+   "puntaje6": {
+    "dias": 116,
+    "error_medio_mm": 3.04,
+    "rmse": 6.53,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 17.3,
+    "cuando_dice_5mm_llueve": 47.1,
+    "total_pronosticado_vs_real": 0.77
+   },
+   "puntaje3_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.84,
+    "rmse": 7,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 43.8,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 40,
+    "total_pronosticado_vs_real": 0.51
+   },
+   "top3": {
+    "dias": 116,
+    "error_medio_mm": 3.28,
+    "rmse": 7.1,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 56.3,
+    "falsas_alarmas": 17.3,
+    "cuando_dice_5mm_llueve": 47.6,
+    "total_pronosticado_vs_real": 0.8
+   },
+   "aifs_solo": {
+    "dias": 116,
+    "error_medio_mm": 3.38,
+    "rmse": 7.56,
+    "acierta_si_llueve_o_no": 75.9,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 47.1,
+    "total_pronosticado_vs_real": 0.73
+   },
+   "puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 3.03,
+    "rmse": 6.58,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 47.4,
+    "total_pronosticado_vs_real": 0.75
+   },
+   "puntaje3_120d_recortado": {
+    "dias": 116,
+    "error_medio_mm": 2.86,
+    "rmse": 7.04,
+    "acierta_si_llueve_o_no": 74.1,
+    "detecta_lluvias_5mm": 43.8,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 40,
+    "total_pronosticado_vs_real": 0.51
+   },
+   "inv_error4_120d": {
+    "dias": 116,
+    "error_medio_mm": 3.22,
+    "rmse": 7.48,
+    "acierta_si_llueve_o_no": 75,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 47.1,
+    "total_pronosticado_vs_real": 0.69
+   },
+   "sesgo_parcial_puntaje3_120d": {
+    "dias": 116,
+    "error_medio_mm": 3.06,
+    "rmse": 6.74,
+    "acierta_si_llueve_o_no": 72.4,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 47.1,
+    "total_pronosticado_vs_real": 0.76
    }
   }
  },
  "modelos": {
   "gfs": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.9,
-    "rmse": 4.79,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 85.7,
-    "total_pronosticado_vs_real": 0.82
+    "dias": 116,
+    "error_medio_mm": 1.93,
+    "rmse": 4.77,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 86.7,
+    "total_pronosticado_vs_real": 0.81
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.19,
-    "rmse": 5.88,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 78.6,
+    "dias": 116,
+    "error_medio_mm": 2.18,
+    "rmse": 5.8,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 75,
     "falsas_alarmas": 2.7,
-    "cuando_dice_5mm_llueve": 73.3,
-    "total_pronosticado_vs_real": 0.67
+    "cuando_dice_5mm_llueve": 75,
+    "total_pronosticado_vs_real": 0.7
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 3.4,
-    "rmse": 8.04,
+    "dias": 116,
+    "error_medio_mm": 3.53,
+    "rmse": 8.21,
     "acierta_si_llueve_o_no": 75,
     "detecta_lluvias_5mm": 50,
-    "falsas_alarmas": 12.3,
-    "cuando_dice_5mm_llueve": 57.9,
-    "total_pronosticado_vs_real": 0.89
+    "falsas_alarmas": 12,
+    "cuando_dice_5mm_llueve": 60,
+    "total_pronosticado_vs_real": 0.82
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 3,
-    "rmse": 7.13,
-    "acierta_si_llueve_o_no": 65.2,
-    "detecta_lluvias_5mm": 35.7,
-    "falsas_alarmas": 13.7,
-    "cuando_dice_5mm_llueve": 28.6,
-    "total_pronosticado_vs_real": 0.41
+    "dias": 116,
+    "error_medio_mm": 3.3,
+    "rmse": 7.82,
+    "acierta_si_llueve_o_no": 63.8,
+    "detecta_lluvias_5mm": 31.3,
+    "falsas_alarmas": 14.7,
+    "cuando_dice_5mm_llueve": 25,
+    "total_pronosticado_vs_real": 0.38
    }
   },
   "ecmwf": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.78,
-    "rmse": 5.32,
-    "acierta_si_llueve_o_no": 81.3,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 84.6,
-    "total_pronosticado_vs_real": 0.92
+    "dias": 116,
+    "error_medio_mm": 1.79,
+    "rmse": 5.26,
+    "acierta_si_llueve_o_no": 81.9,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 85.7,
+    "total_pronosticado_vs_real": 0.91
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 1.97,
-    "rmse": 4.69,
-    "acierta_si_llueve_o_no": 76.8,
-    "detecta_lluvias_5mm": 64.3,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 90,
-    "total_pronosticado_vs_real": 0.76
+    "dias": 116,
+    "error_medio_mm": 2.01,
+    "rmse": 4.71,
+    "acierta_si_llueve_o_no": 77.6,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 90.9,
+    "total_pronosticado_vs_real": 0.81
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 2.86,
-    "rmse": 7.04,
-    "acierta_si_llueve_o_no": 72.3,
-    "detecta_lluvias_5mm": 64.3,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 83.3,
-    "total_pronosticado_vs_real": 0.68
+    "dias": 116,
+    "error_medio_mm": 3.04,
+    "rmse": 7.34,
+    "acierta_si_llueve_o_no": 72.4,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 84.6,
+    "total_pronosticado_vs_real": 0.63
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 3.39,
-    "rmse": 7.33,
-    "acierta_si_llueve_o_no": 66.1,
+    "dias": 116,
+    "error_medio_mm": 3.63,
+    "rmse": 7.68,
+    "acierta_si_llueve_o_no": 65.5,
     "detecta_lluvias_5mm": 50,
-    "falsas_alarmas": 15.1,
-    "cuando_dice_5mm_llueve": 53.3,
-    "total_pronosticado_vs_real": 1.14
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 52.9,
+    "total_pronosticado_vs_real": 1.06
    }
   },
   "icon": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.47,
-    "rmse": 3.8,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 1.4,
+    "dias": 116,
+    "error_medio_mm": 1.78,
+    "rmse": 5.3,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 1.3,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.63
+    "total_pronosticado_vs_real": 0.79
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.05,
-    "rmse": 5.44,
+    "dias": 116,
+    "error_medio_mm": 2.04,
+    "rmse": 5.36,
     "acierta_si_llueve_o_no": 75,
-    "detecta_lluvias_5mm": 71.4,
+    "detecta_lluvias_5mm": 68.8,
     "falsas_alarmas": 2.7,
-    "cuando_dice_5mm_llueve": 76.9,
-    "total_pronosticado_vs_real": 0.63
+    "cuando_dice_5mm_llueve": 78.6,
+    "total_pronosticado_vs_real": 0.65
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 2.53,
-    "rmse": 6.12,
-    "acierta_si_llueve_o_no": 73.2,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 11,
+    "dias": 116,
+    "error_medio_mm": 2.8,
+    "rmse": 6.91,
+    "acierta_si_llueve_o_no": 72.4,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 10.7,
     "cuando_dice_5mm_llueve": 81.3,
-    "total_pronosticado_vs_real": 0.83
+    "total_pronosticado_vs_real": 0.73
    },
    "7": null
   },
   "gem": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 2.28,
-    "rmse": 6.11,
-    "acierta_si_llueve_o_no": 82.1,
-    "detecta_lluvias_5mm": 85.7,
+    "dias": 116,
+    "error_medio_mm": 2.53,
+    "rmse": 6.85,
+    "acierta_si_llueve_o_no": 81.9,
+    "detecta_lluvias_5mm": 87.5,
     "falsas_alarmas": 2.7,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.99
+    "total_pronosticado_vs_real": 1.1
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.05,
-    "rmse": 5.66,
-    "acierta_si_llueve_o_no": 78.6,
-    "detecta_lluvias_5mm": 64.3,
-    "falsas_alarmas": 1.4,
-    "cuando_dice_5mm_llueve": 90.9,
-    "total_pronosticado_vs_real": 0.66
+    "dias": 116,
+    "error_medio_mm": 2.14,
+    "rmse": 5.75,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 91.7,
+    "total_pronosticado_vs_real": 0.74
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 3.49,
-    "rmse": 7.86,
-    "acierta_si_llueve_o_no": 72.3,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 11,
-    "cuando_dice_5mm_llueve": 56.3,
-    "total_pronosticado_vs_real": 0.96
+    "dias": 116,
+    "error_medio_mm": 3.46,
+    "rmse": 7.76,
+    "acierta_si_llueve_o_no": 73.3,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 58.8,
+    "total_pronosticado_vs_real": 0.94
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 3.02,
-    "rmse": 6.74,
-    "acierta_si_llueve_o_no": 68.8,
-    "detecta_lluvias_5mm": 35.7,
-    "falsas_alarmas": 9.6,
-    "cuando_dice_5mm_llueve": 53.8,
-    "total_pronosticado_vs_real": 0.71
+    "dias": 116,
+    "error_medio_mm": 3.16,
+    "rmse": 6.79,
+    "acierta_si_llueve_o_no": 68.1,
+    "detecta_lluvias_5mm": 43.8,
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 56.3,
+    "total_pronosticado_vs_real": 0.8
    }
   },
   "aifs": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.7,
-    "rmse": 4.34,
-    "acierta_si_llueve_o_no": 82.1,
-    "detecta_lluvias_5mm": 92.9,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 87.5,
-    "total_pronosticado_vs_real": 1.02
+    "dias": 116,
+    "error_medio_mm": 1.71,
+    "rmse": 4.31,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 8,
+    "cuando_dice_5mm_llueve": 88.9,
+    "total_pronosticado_vs_real": 1.01
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 1.57,
-    "rmse": 3.81,
-    "acierta_si_llueve_o_no": 80.4,
+    "dias": 116,
+    "error_medio_mm": 1.63,
+    "rmse": 3.91,
+    "acierta_si_llueve_o_no": 81,
     "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 9.6,
-    "cuando_dice_5mm_llueve": 81.3,
-    "total_pronosticado_vs_real": 0.91
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 83.3,
+    "total_pronosticado_vs_real": 0.89
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 1.98,
-    "rmse": 5.05,
-    "acierta_si_llueve_o_no": 76.8,
-    "detecta_lluvias_5mm": 100,
-    "falsas_alarmas": 9.6,
-    "cuando_dice_5mm_llueve": 86.7,
-    "total_pronosticado_vs_real": 0.92
+    "dias": 116,
+    "error_medio_mm": 2.24,
+    "rmse": 5.98,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 93.8,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 87.5,
+    "total_pronosticado_vs_real": 0.83
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 3,
-    "rmse": 6.77,
-    "acierta_si_llueve_o_no": 76.8,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 15.1,
-    "cuando_dice_5mm_llueve": 50,
-    "total_pronosticado_vs_real": 0.77
+    "dias": 116,
+    "error_medio_mm": 3.38,
+    "rmse": 7.56,
+    "acierta_si_llueve_o_no": 75.9,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 16,
+    "cuando_dice_5mm_llueve": 47.1,
+    "total_pronosticado_vs_real": 0.73
    }
   },
   "aigfs": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.75,
-    "rmse": 4.27,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 92.9,
-    "total_pronosticado_vs_real": 0.78
+    "dias": 116,
+    "error_medio_mm": 1.82,
+    "rmse": 4.33,
+    "acierta_si_llueve_o_no": 80.2,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 0.82
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.08,
-    "rmse": 5.61,
-    "acierta_si_llueve_o_no": 83,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 4.1,
+    "dias": 116,
+    "error_medio_mm": 2.09,
+    "rmse": 5.54,
+    "acierta_si_llueve_o_no": 82.8,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 100,
-    "total_pronosticado_vs_real": 0.7
+    "total_pronosticado_vs_real": 0.71
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 2.91,
-    "rmse": 7.74,
-    "acierta_si_llueve_o_no": 77.7,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 87.5,
-    "total_pronosticado_vs_real": 0.7
+    "dias": 116,
+    "error_medio_mm": 3.13,
+    "rmse": 8.09,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 56.3,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 88.9,
+    "total_pronosticado_vs_real": 0.64
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 2.73,
-    "rmse": 6.89,
-    "acierta_si_llueve_o_no": 72.3,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 8.2,
-    "cuando_dice_5mm_llueve": 66.7,
-    "total_pronosticado_vs_real": 0.55
+    "dias": 116,
+    "error_medio_mm": 3.01,
+    "rmse": 7.44,
+    "acierta_si_llueve_o_no": 71.6,
+    "detecta_lluvias_5mm": 56.3,
+    "falsas_alarmas": 9.3,
+    "cuando_dice_5mm_llueve": 61.5,
+    "total_pronosticado_vs_real": 0.52
    }
   },
   "ukmo": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.66,
-    "rmse": 4.75,
-    "acierta_si_llueve_o_no": 83.9,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 1.4,
-    "cuando_dice_5mm_llueve": 92.3,
-    "total_pronosticado_vs_real": 0.73
+    "dias": 116,
+    "error_medio_mm": 1.97,
+    "rmse": 5.97,
+    "acierta_si_llueve_o_no": 84.5,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 93.3,
+    "total_pronosticado_vs_real": 0.88
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 1.92,
-    "rmse": 4.71,
-    "acierta_si_llueve_o_no": 81.3,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 81.8,
-    "total_pronosticado_vs_real": 0.77
+    "dias": 116,
+    "error_medio_mm": 1.91,
+    "rmse": 4.65,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 83.3,
+    "total_pronosticado_vs_real": 0.78
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 3.28,
-    "rmse": 8.63,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 9.6,
+    "dias": 116,
+    "error_medio_mm": 3.52,
+    "rmse": 9.15,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 50,
+    "falsas_alarmas": 9.3,
     "cuando_dice_5mm_llueve": 66.7,
-    "total_pronosticado_vs_real": 0.99
+    "total_pronosticado_vs_real": 0.87
    },
    "7": null
   },
   "arpege": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 1.59,
-    "rmse": 4.87,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 4.1,
-    "cuando_dice_5mm_llueve": 90,
-    "total_pronosticado_vs_real": 0.67
+    "dias": 116,
+    "error_medio_mm": 1.62,
+    "rmse": 4.82,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 81.3,
+    "falsas_alarmas": 4,
+    "cuando_dice_5mm_llueve": 91.7,
+    "total_pronosticado_vs_real": 0.74
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.08,
-    "rmse": 5.33,
-    "acierta_si_llueve_o_no": 80.4,
-    "detecta_lluvias_5mm": 85.7,
-    "falsas_alarmas": 5.5,
-    "cuando_dice_5mm_llueve": 76.9,
-    "total_pronosticado_vs_real": 0.74
+    "dias": 116,
+    "error_medio_mm": 2.22,
+    "rmse": 5.61,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 87.5,
+    "falsas_alarmas": 5.3,
+    "cuando_dice_5mm_llueve": 80,
+    "total_pronosticado_vs_real": 0.72
    },
    "5": null,
    "7": null
   },
   "jma": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 2.2,
-    "rmse": 6,
-    "acierta_si_llueve_o_no": 79.5,
-    "detecta_lluvias_5mm": 78.6,
-    "falsas_alarmas": 6.8,
-    "cuando_dice_5mm_llueve": 83.3,
-    "total_pronosticado_vs_real": 0.73
+    "dias": 116,
+    "error_medio_mm": 2.27,
+    "rmse": 6.04,
+    "acierta_si_llueve_o_no": 79.3,
+    "detecta_lluvias_5mm": 75,
+    "falsas_alarmas": 6.7,
+    "cuando_dice_5mm_llueve": 84.6,
+    "total_pronosticado_vs_real": 0.71
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 2.33,
-    "rmse": 6.05,
-    "acierta_si_llueve_o_no": 81.3,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 4.1,
+    "dias": 116,
+    "error_medio_mm": 2.57,
+    "rmse": 6.67,
+    "acierta_si_llueve_o_no": 81,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 4,
     "cuando_dice_5mm_llueve": 83.3,
-    "total_pronosticado_vs_real": 0.64
+    "total_pronosticado_vs_real": 0.57
    },
    "5": {
-    "dias": 112,
-    "error_medio_mm": 3.18,
-    "rmse": 7.84,
-    "acierta_si_llueve_o_no": 70.5,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 8.2,
+    "dias": 116,
+    "error_medio_mm": 3.42,
+    "rmse": 8.41,
+    "acierta_si_llueve_o_no": 69.8,
+    "detecta_lluvias_5mm": 50,
+    "falsas_alarmas": 8,
     "cuando_dice_5mm_llueve": 60,
-    "total_pronosticado_vs_real": 0.66
+    "total_pronosticado_vs_real": 0.58
    },
    "7": {
-    "dias": 112,
-    "error_medio_mm": 3.97,
-    "rmse": 9.35,
-    "acierta_si_llueve_o_no": 67,
-    "detecta_lluvias_5mm": 42.9,
-    "falsas_alarmas": 12.3,
+    "dias": 116,
+    "error_medio_mm": 4.17,
+    "rmse": 9.73,
+    "acierta_si_llueve_o_no": 67.2,
+    "detecta_lluvias_5mm": 43.8,
+    "falsas_alarmas": 13.3,
     "cuando_dice_5mm_llueve": 33.3,
-    "total_pronosticado_vs_real": 0.96
+    "total_pronosticado_vs_real": 0.87
    }
   },
   "cma": {
    "1": {
-    "dias": 112,
-    "error_medio_mm": 2.19,
-    "rmse": 5.23,
-    "acierta_si_llueve_o_no": 77.7,
-    "detecta_lluvias_5mm": 57.1,
-    "falsas_alarmas": 1.4,
-    "cuando_dice_5mm_llueve": 75,
-    "total_pronosticado_vs_real": 0.66
+    "dias": 116,
+    "error_medio_mm": 2.2,
+    "rmse": 5.21,
+    "acierta_si_llueve_o_no": 78.4,
+    "detecta_lluvias_5mm": 62.5,
+    "falsas_alarmas": 1.3,
+    "cuando_dice_5mm_llueve": 78.6,
+    "total_pronosticado_vs_real": 0.68
    },
    "3": {
-    "dias": 112,
-    "error_medio_mm": 3.05,
-    "rmse": 7.64,
-    "acierta_si_llueve_o_no": 77.7,
-    "detecta_lluvias_5mm": 71.4,
-    "falsas_alarmas": 11,
-    "cuando_dice_5mm_llueve": 61.1,
-    "total_pronosticado_vs_real": 0.87
+    "dias": 116,
+    "error_medio_mm": 3.25,
+    "rmse": 8.02,
+    "acierta_si_llueve_o_no": 76.7,
+    "detecta_lluvias_5mm": 68.8,
+    "falsas_alarmas": 10.7,
+    "cuando_dice_5mm_llueve": 63.2,
+    "total_pronosticado_vs_real": 0.79
    },
    "5": null,
    "7": null
@@ -1041,24 +1601,24 @@
  },
  "temp": {
   "1": {
-   "dias": 112,
+   "dias": 116,
    "error_promedio_simple": 0.67,
    "error_corregido_sesgo": 0.67
   },
   "3": {
-   "dias": 112,
-   "error_promedio_simple": 0.9,
-   "error_corregido_sesgo": 0.9
+   "dias": 116,
+   "error_promedio_simple": 0.92,
+   "error_corregido_sesgo": 0.92
   },
   "5": {
-   "dias": 112,
+   "dias": 116,
    "error_promedio_simple": 1.34,
    "error_corregido_sesgo": 1.3
   },
   "7": {
-   "dias": 112,
-   "error_promedio_simple": 1.68,
-   "error_corregido_sesgo": 1.64
+   "dias": 116,
+   "error_promedio_simple": 1.66,
+   "error_corregido_sesgo": 1.63
   }
  }
 }
