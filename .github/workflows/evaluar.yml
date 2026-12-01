@@ -15,7 +15,7 @@ jobs:
       - run: |
           git config user.name "pronostico-bot"
           git config user.email "pronostico-bot@users.noreply.github.com"
-          git pull --rebase -q
           git add evaluacion.json
           git diff --cached --quiet || git commit -m "Evaluación de modelos $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs -q
           git push
