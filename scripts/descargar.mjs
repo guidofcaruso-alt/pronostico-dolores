@@ -74,4 +74,30 @@ for(const [id,m] of Object.entries(DET)){try{const r=await J(`https://previous-r
 
 if(!Object.keys(D.det).length){console.error('Sin datos de ningún modelo:',D.err);process.exit(1)}
 writeFileSync('data.json',JSON.stringify(D));
+// Resumen chico para el widget del teléfono: lluvia de los próximos días con la misma combinación que la página
+try{
+  const LD=[1,3,5,7];const SC={};
+  const obsAt={};if(D.obs)D.obs.p.forEach((p,i)=>{obsAt[addDays(D.obs.start,i)]=p});
+  for(const [id,leads] of Object.entries(D.prev||{})){SC[id]={};
+    for(const l of LD){const L=leads[l];if(!L){SC[id][l]=null;continue}let n=0,hit=0,pod=0,podN=0,mm=0;
+      L.p.forEach((f,i)=>{const o=obsAt[addDays(D.obs.start,i)];if(!isNum(f)||!isNum(o))return;n++;if((f>=1)===(o>=1))hit++;if(o>=5){podN++;if(f>=1)pod++}if(Math.abs(f-o)<=Math.max(2,0.3*o))mm++});
+      SC[id][l]=n<10?null:(podN?(100*hit/n+100*mm/n+100*pod/podN)/3:(100*hit/n+100*mm/n)/2)}}
+  const leadFor=d=>{const l=Math.max(1,d);return LD.reduce((b,x)=>Math.abs(x-l)<Math.abs(b-l)?x:b,1)};
+  const score=(id,di)=>{const s=SC[id];if(!s)return null;const l=leadFor(di);if(isNum(s[l]))return s[l];const av=LD.filter(x=>isNum(s[x])).sort((a,b)=>Math.abs(a-l)-Math.abs(b-l));return av.length?s[av[0]]:null};
+  const weight=(id,di)=>{let w=score(id,di);if(w==null){const all=Object.keys(SC).map(x=>score(x,di)).filter(isNum);w=all.length?mean(all):50}return Math.pow(Math.max(w,5)/100,3)};
+  const wavg=(e,di)=>{let s=0,ws=0;e.forEach(x=>{const w=weight(x.id,di);s+=w*x.v;ws+=w});return ws?s/ws:null};
+  const trimmed=(v,di)=>v.length<5?wavg(v,di):wavg([...v].sort((a,b)=>a.v-b.v).slice(1,-1),di);
+  const dias=[];
+  for(let i=0;i<5;i++){const day=addDays(D0,i);
+    const v=Object.entries(D.det).map(([id,x])=>{const j=x.d.time.indexOf(day);return {id,v:j<0?null:x.d.p[j]}}).filter(x=>isNum(x.v));
+    if(v.length<2)continue;
+    const base=i>=4?trimmed(v,i):wavg(v,i);const a=v.find(x=>x.id==='aifs');
+    const mm=(!a||i<=1)?base:(i<=5?0.5:0.33)*a.v+(1-(i<=5?0.5:0.33))*base;
+    const j=D.ensD?D.ensD.time.indexOf(day):-1;let prob=j>=0?D.ensD.p1[j]:null;
+    if(!isNum(prob))prob=r0(100*v.filter(x=>x.v>=1).length/v.length);
+    const vs=v.map(x=>x.v);
+    dias.push({fecha:day,mm:r1(mm),prob,min:r1(Math.min(...vs)),max:r1(Math.max(...vs)),modelos:v.length})}
+  writeFileSync('resumen.json',JSON.stringify({gen:D.gen,lugar:'Dolores, Soriano',dias}));
+}catch(e){console.error('resumen:',e.message)}
+
 console.log('data.json escrito. Modelos:',Object.keys(D.det).join(', '),'| errores:',D.err.length?D.err.join('; '):'ninguno');
